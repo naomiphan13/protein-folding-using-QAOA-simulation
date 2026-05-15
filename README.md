@@ -68,7 +68,7 @@ where $P_{\text{overlap}}(i, j)$ is a projector detecting when the sum of displa
 
 Rewards energetically favorable residue contacts using the **Miyazawa-Jernigan (MJ) statistical potential** [1]:
 
-$$H_{\text{interact}} = \sum_{i < j-1} e_{ij} \sum_{d^*} P_{\text{contact}}(i, j, d^*)$$
+$$H_{\text{interact}} = \sum_{i < j-1} e_{ij} \sum_{d^{*}} P_{\text{contact}}(i, j, d^{*})$$
 
 where $e_{ij}$ is the MJ contact energy for the amino acid pair $(i, j)$, and the inner sum is over displacement configurations $d^*$ corresponding to lattice-adjacent (but non-bonded) positions. Default weight: $\kappa_i = 1$.
 
